@@ -20,6 +20,24 @@ Buku ini menegaskan bahwa pemahaman tidak seharusnya berhenti pada pengetahuan, 
 pdf: "https://drive.google.com/file/d/1PHTWAFeIm_QYATXLmtaC_7vDJFASiSSO/view?usp=drivesdk"
 },
  {
+judul: "10 ASPEK CIPTA WENING",
+subjudul: "Landasan Pemikiran dan Jalan Menuju Kejernihan Cipta",
+penulis: "Dhimas Purnomo, SH",
+kategori: "cipta-rasa-karsa",
+halaman: "aspek-cipta-wening.html",
+sampul: "aspek-cipta-wening.jpg",
+abstraksi: `Buku "10 Aspek Cipta Wening: Landasan Pemikiran dan Jalan Menuju Kejernihan Cipta" ini membahas pengembangan kemampuan Cipta manusia melalui sepuluh aspek yang saling berhubungan dan membentuk satu kesatuan. Pembahasan ini berangkat dari pemikiran bahwa kemampuan berpikir merupakan salah satu unsur penting dalam kehidupan manusia, karena melalui Cipta manusia berusaha memahami kenyataan, mengolah pengetahuan, mengenali persoalan, mempertimbangkan berbagai kemungkinan, dan menentukan tindakan. Namun, aktivitas berpikir tidak selalu menghasilkan pemahaman yang tepat. Pemikiran dapat dipengaruhi oleh keterbatasan pengetahuan, pengalaman, prasangka, kepentingan pribadi, serta keadaan batin. Oleh sebab itu, manusia memerlukan pengembangan Cipta yang tidak hanya berorientasi pada penambahan pengetahuan, tetapi juga pada kejernihan, ketepatan, ketertiban, dan kematangan pemahaman.
+
+Buku ini menguraikan sepuluh aspek Cipta Wening, yaitu Kesadaran Cipta, Pengenalan Cipta, Kejernihan Pamawas, Ketepatan Pamikir, Ketertiban Cipta, Kawicaksanan Cipta, Kebebasan Cipta, Keteguhan Cipta, Keselarasan Cipta, dan Purnaning Cipta. Kesadaran Cipta menjadi dasar untuk memperhatikan aktivitas berpikir. Pengenalan Cipta membantu manusia memahami isi dan kecenderungan pemikirannya. Kejernihan Pamawas mengembangkan kemampuan memandang persoalan secara lebih terbuka dan tidak dikuasai prasangka. Ketepatan Pamikir berkaitan dengan kemampuan menyusun pemahaman sesuai kenyataan. Ketertiban Cipta membantu menjaga keteraturan proses berpikir. Kawicaksanan Cipta mengarahkan penggunaan pemikiran secara bertanggung jawab. Kebebasan Cipta membangun kemandirian dalam mempertimbangkan sesuatu, sedangkan Keteguhan Cipta membantu mempertahankan pemahaman yang tepat tanpa menutup diri terhadap perbaikan. Keselarasan Cipta menempatkan kemampuan berpikir dalam hubungan yang seimbang dengan Rasa dan Karsa.
+
+Kesepuluh aspek tersebut tidak dipahami sebagai kemampuan yang berdiri sendiri, melainkan sebagai unsur yang saling melengkapi dalam proses pengembangan Cipta. Keseluruhannya mengarah pada Purnaning Cipta, yaitu kematangan kemampuan berpikir yang terbentuk melalui keterpaduan seluruh aspek. Purnaning Cipta bukan keadaan ketika manusia telah mengetahui segala sesuatu atau tidak lagi mungkin melakukan kesalahan. Purnaning Cipta merupakan kondisi ketika manusia mampu menggunakan pemikirannya secara sadar, jernih, tepat, tertib, bijaksana, mandiri, dan bertanggung jawab, sekaligus tetap bersedia belajar serta memperbaiki pemahaman.
+
+Landasan pembahasan buku ini juga menempatkan Cipta dalam kesatuan dengan Rasa dan Karsa. Cipta berperan dalam memahami dan mempertimbangkan, Rasa memberikan kepekaan terhadap pengalaman batin dan keadaan yang dihadapi, sedangkan Karsa mengarahkan kehendak menuju tindakan. Keselarasan ketiganya diperlukan agar kejernihan pemikiran dapat diwujudkan dalam perilaku yang tepat.
+
+Tujuan utama buku ini adalah memberikan kerangka pemahaman mengenai pengembangan Cipta sebagai landasan untuk memahami kehidupan dan membangun perilaku utama. Keberhasilan pengembangan Cipta tidak hanya diukur melalui luasnya pengetahuan atau kecakapan menghasilkan pemikiran, tetapi juga melalui ketepatan keputusan, kebijaksanaan sikap, tanggung jawab tindakan, dan keselarasan perilaku dalam kehidupan sehari-hari. Dengan demikian, Cipta Wening diarahkan bukan sekadar menjadi kemampuan intelektual, melainkan menjadi dasar bagi kehidupan manusia yang lebih sadar, jernih, bijaksana, dan bertanggung jawab.`,
+pdf: "https://drive.google.com/file/d/1ggcL_y43Zndg6jqXOClzgEsBWbtjBIvv/view?usp=drivesdk"
+},
+ {
 judul: "10 ESENSI POKOK SPIRITUALITAS",
 subjudul: "Memahami Hakikat Spiritualitas, Jati Diri, Kebenaran Hakiki, dan Tatananing Panguripan",
 penulis: "Dhimas Purnomo, SH",
