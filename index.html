@@ -7,12 +7,11 @@
   <title>Katalog Buku Uttamopadesa | Dhimas Purnomo, SH</title>
 
   <meta name="description" content="Pustaka Uttamopadesa merupakan himpunan buku dan kawruh yang memuat pemikiran, pemahaman, serta pengembangan pengetahuan tentang kehidupan, kesadaran, dan laku utama.">
-
   <meta name="google-site-verification" content="BZM9b_cgLCPHgacUItotSgKDyom-fjmf6UkHBgW8wZA">
 
   <meta name="robots" content="index, follow">
   <meta name="author" content="Dhimas Purnomo, SH">
-  <meta name="theme-color" content="#174b35">
+  <meta name="theme-color" content="#103523">
 
   <link rel="canonical" href="https://pustakauttamopadesa.blogspot.com/">
 
@@ -46,10 +45,12 @@
       padding: 20px;
     }
 
+    /* HEADER */
+
     .kepala {
       text-align: center;
       padding: 38px 20px 30px;
-      background: #174b35;
+      background: #103523;
       color: #fff;
       border-radius: 10px;
     }
@@ -66,6 +67,8 @@
       font-size: 16px;
       color: #e5eadf;
     }
+
+    /* MENU */
 
     .menu {
       display: flex;
@@ -91,19 +94,19 @@
     }
 
     .tombol-hijau {
-      background: #26734d;
+      background: #194b32;
     }
 
     .tombol-hijau:hover {
-      background: #185b39;
+      background: #28613e;
     }
 
     .tombol-arsip {
-      background: #8a6735;
+      background: #80602f;
     }
 
     .tombol-arsip:hover {
-      background: #705027;
+      background: #654923;
     }
 
     .jumlah-buku {
@@ -112,7 +115,7 @@
       align-items: center;
       justify-content: center;
       min-width: 48px;
-      color: #174b35;
+      color: #103523;
       font-family: Arial, sans-serif;
       line-height: 1.2;
     }
@@ -124,7 +127,7 @@
       width: 34px;
       height: 34px;
       border-radius: 50%;
-      background: #174b35;
+      background: #103523;
       color: #fff;
       font-size: 14px;
       font-weight: bold;
@@ -137,6 +140,8 @@
       font-weight: bold;
     }
 
+    /* KONTEN UTAMA */
+
     .isi {
       background: #fff;
       padding: 30px;
@@ -145,7 +150,7 @@
     }
 
     .isi h2 {
-      color: #174b35;
+      color: #103523;
       font-size: 25px;
       margin: 0 0 18px;
       line-height: 1.4;
@@ -166,7 +171,7 @@
     .garis {
       width: 75px;
       height: 3px;
-      background: #b18b4c;
+      background: #a8894e;
       margin: 18px 0 25px;
     }
 
@@ -182,14 +187,16 @@
       margin-bottom: 9px;
     }
 
+    /* IDENTITAS PENYUSUN */
+
     .identitas {
       display: flex;
       align-items: center;
       gap: 20px;
       margin-top: 35px;
       padding: 20px;
-      background: #f2f4ed;
-      border-left: 4px solid #8a6735;
+      background: #f0f3ed;
+      border-left: 4px solid #80602f;
       border-radius: 5px;
     }
 
@@ -206,12 +213,42 @@
       text-align: left;
     }
 
+    /* TOMBOL UTTAMOPADESA BLOG */
+
+    .tautan-blog {
+      text-align: center;
+      margin: 32px 0 35px;
+    }
+
+    .tombol-blog {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 12px 27px;
+      background: #103523;
+      color: #fff;
+      border: 1px solid #a8894e;
+      border-radius: 6px;
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+      font-weight: bold;
+      letter-spacing: .3px;
+      transition: background .2s ease;
+    }
+
+    .tombol-blog:hover {
+      background: #28613e;
+    }
+
+    /* FOOTER */
+
     .penutup {
       text-align: center;
-      margin-top: 35px;
+      margin-top: 0;
       padding: 24px 15px;
       color: #e8eee7;
-      background: #174b35;
+      background: #103523;
       border-radius: 8px;
       font-size: 13px;
     }
@@ -219,6 +256,8 @@
     .penutup p {
       margin: 4px 0;
     }
+
+    /* TOMBOL KEMBALI KE ATAS */
 
     #backToTop {
       position: fixed;
@@ -228,7 +267,7 @@
       height: 43px;
       border: none;
       border-radius: 50%;
-      background: #174b35;
+      background: #103523;
       color: white;
       font-size: 21px;
       cursor: pointer;
@@ -238,8 +277,10 @@
     }
 
     #backToTop:hover {
-      background: #26734d;
+      background: #28613e;
     }
+
+    /* RESPONSIVE MOBILE */
 
     @media (max-width: 600px) {
       .halaman {
@@ -280,6 +321,11 @@
         width: 70px;
         height: 70px;
       }
+
+      .tombol-blog {
+        padding: 11px 20px;
+        font-size: 13px;
+      }
     }
   </style>
 </head>
@@ -294,6 +340,7 @@
     </header>
 
     <nav class="menu" aria-label="Menu utama">
+
       <a class="tombol tombol-hijau" href="./daftar-buku.html">
         ☰ Daftar Buku
       </a>
@@ -307,6 +354,7 @@
         <span class="lingkaran" id="jumlahBuku">0</span>
         <small>Buku</small>
       </a>
+
     </nav>
 
     <main class="isi">
@@ -409,6 +457,7 @@
             </a>
             — katalog buku Pustaka Uttamopadesa.
           </li>
+
           <li>
             <a href="./jurnal.html">
               <strong>Arsip Jurnal</strong>
@@ -419,6 +468,7 @@
       </section>
 
       <section class="identitas">
+
         <img src="./identitas.jpg"
              alt="Identitas penyusun Pustaka Uttamopadesa"
              onerror="this.style.display='none'">
@@ -427,9 +477,21 @@
           <p><strong>Dhimas Purnomo, SH</strong></p>
           <p>Penyusun Kawruh Uttamopadesa</p>
         </div>
+
       </section>
 
     </main>
+
+    <!-- LINK MENUJU UTTAMOPADESA BLOG -->
+
+    <div class="tautan-blog">
+      <a class="tombol-blog"
+         href="https://uttamopadesa67.blogspot.com/"
+         target="_blank"
+         rel="noopener noreferrer">
+        ↗ Kunjungi Uttamopadesa Blog
+      </a>
+    </div>
 
     <footer class="penutup">
       <p><strong>PUSTAKA UTTAMOPADESA</strong></p>
@@ -439,7 +501,8 @@
 
   </div>
 
-  <button id="backToTop" aria-label="Kembali ke atas"
+  <button id="backToTop"
+          aria-label="Kembali ke atas"
           title="Kembali ke atas">↑</button>
 
   <script src="./daftar-artikel.js"></script>
