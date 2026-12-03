@@ -20,6 +20,28 @@ Buku ini menegaskan bahwa pemahaman tidak seharusnya berhenti pada pengetahuan, 
 pdf: "https://drive.google.com/file/d/1PHTWAFeIm_QYATXLmtaC_7vDJFASiSSO/view?usp=drivesdk"
 },
  {
+judul: "JATI DIRI ADALAH PEMAHAMAN BUKAN HASIL RITUAL",
+subjudul: "Menemukan Kebenaran Diri melalui Pemahaman Kehidupan, Kesadaran, dan Pemurnian Cipta, Rasa, serta Karsa",
+penulis: "Dhimas Purnomo, SH",
+kategori: "hakikat-manusia",
+halaman: "pemahaman-jati-diri.html",
+sampul: "pemahaman-jati-diri.jpg",
+abstraksi: `Jati Diri Adalah Pemahaman, Bukan Hasil Ritual ini merupakan buku yang membahas pengenalan jati diri melalui pemahaman terhadap keberadaan manusia, kesadaran, dan pemurnian cipta, rasa, serta karsa. Buku ini berangkat dari kenyataan bahwa pencarian jati diri sering kali dipahami secara keliru. Sebagian orang menghubungkan pengenalan diri dengan kegiatan ritual, pengalaman batin yang dianggap istimewa, banyaknya pengetahuan, atau pengakuan dari orang lain. Padahal, semua itu tidak secara otomatis menunjukkan bahwa seseorang telah memahami dirinya sendiri.
+
+Pokok pemikiran buku ini menegaskan bahwa jati diri bukanlah hasil yang diperoleh melalui banyaknya kegiatan lahiriah, melainkan sesuatu yang perlu dipahami melalui kesadaran terhadap keberadaan manusia. Pengenalan diri tidak cukup dilakukan dengan mengenali nama, identitas, kedudukan, kepribadian, maupun gambaran diri yang tampak dari luar. Manusia perlu memahami hubungan antara raga, keadaan batin, kesadaran, dan kehidupan yang memungkinkan dirinya hadir serta menjalani berbagai pengalaman.
+
+Pembahasan disusun secara bertahap, dimulai dari pengertian jati diri dan berbagai kekeliruan dalam memahaminya, kemudian dilanjutkan dengan pembahasan mengenai kedudukan ritual, kesadaran, mawas diri, serta berbagai penghalang dalam proses pengenalan diri. Selanjutnya, buku ini menguraikan pentingnya pemahaman sebagai dasar pengenalan jati diri, pemurnian cipta, rasa, dan karsa, serta kedudukan Kawruh Sejati dalam memahami kasunyatan dan Jatining Panguripan.
+
+Dalam kerangka pemikiran tersebut, kesadaran atau cetana dipahami sebagai daya eling yang memungkinkan manusia mengamati keadaan dirinya. Melalui kesadaran, manusia dapat mengenali pikiran yang dipengaruhi prasangka, perasaan yang dikuasai dorongan tidak selaras, serta kehendak yang hanya mengikuti kepentingan pribadi. Proses pengamatan tersebut menjadi dasar bagi pemurnian batin, yaitu mewujudkan Weninging Cipta, Tulusing Rasa, dan Utamaning Karsa.
+
+Buku ini juga menekankan bahwa pemahaman sejati harus menghasilkan perubahan perilaku. Pengetahuan mengenai kebaikan tidak cukup apabila tidak diwujudkan dalam tindakan. Kejujuran, ketulusan, kebijaksanaan, tanggung jawab, dan sikap menghargai kehidupan merupakan bentuk nyata dari pemahaman yang telah berkembang dalam diri manusia.
+
+Salah satu gagasan utama yang menjadi landasan pembahasan adalah bahwa manusia dapat dikenali melalui buah kehidupannya atau wohing panguripan. Sebagaimana pohon dikenal melalui buah yang dihasilkan, kedalaman pemahaman seseorang juga tercermin melalui perilaku dan tindakannya dalam kehidupan sehari-hari. Dengan demikian, ukuran pengenalan jati diri bukanlah banyaknya ritual, panjangnya kegiatan batin, atau pengakuan tentang pencapaian tertentu, melainkan perubahan nyata yang membawa kehidupan menuju keselarasan dan kebaikan.
+
+Secara keseluruhan, buku ini mengarahkan pembaca untuk memahami bahwa pengenalan jati diri merupakan perjalanan kesadaran yang berlangsung sepanjang kehidupan. Tujuannya bukan membangun identitas yang dianggap lebih tinggi daripada orang lain, melainkan memahami keberadaan diri, mengenali keterbatasan, memurnikan keadaan batin, dan mewujudkan pemahaman melalui perilaku yang utama.`,
+pdf: "https://drive.google.com/file/d/1FBTiCw0COQjBhqEjuMr4afXAB1mB47F8/view?usp=drivesdk"
+},
+ {
 judul: "10 ASPEK CIPTA WENING",
 subjudul: "Landasan Pemikiran dan Jalan Menuju Kejernihan Cipta",
 penulis: "Dhimas Purnomo, SH",
