@@ -4,583 +4,484 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>Pustaka Uttamopadesa | Dhimas Purnomo, SH</title>
-  <meta name="description" content="Pustaka Uttamopadesa merupakan kumpulan buku yang memuat pemaparan dan pengembangan berbagai pokok pemahaman tentang Kawruh Uttamopadesa.">
+  <title>Katalog Buku Uttamopadesa | Dhimas Purnomo, SH</title>
+
+  <meta name="description" content="Pustaka Uttamopadesa merupakan himpunan buku dan kawruh yang memuat pemikiran, pemahaman, serta pengembangan pengetahuan tentang kehidupan, kesadaran, dan laku utama.">
+
+  <meta name="google-site-verification" content="BZM9b_cgLCPHgacUItotSgKDyom-fjmf6UkHBgW8wZA">
+
+  <meta name="robots" content="index, follow">
   <meta name="author" content="Dhimas Purnomo, SH">
-  <meta name="theme-color" content="#20372d">
+  <meta name="theme-color" content="#174b35">
+
+  <link rel="canonical" href="https://pustakauttamopadesa.blogspot.com/">
 
   <style>
-    :root {
-      --hijau: #20372d;
-      --emas: #d8bd82;
-      --kertas: #f6f4ed;
-      --putih: #fffefa;
-      --teks: #26342c;
-      --abu: #68736c;
-      --garis: #e2dfd4;
+    * {
+      box-sizing: border-box;
     }
-
-    * { box-sizing: border-box; }
 
     html {
       scroll-behavior: smooth;
-      scroll-padding-top: 18px;
     }
 
     body {
       margin: 0;
-      font-family: Arial, Helvetica, sans-serif;
-      background: var(--kertas);
-      color: var(--teks);
-      line-height: 1.8;
-    }
-
-    .hero {
-      background:
-        radial-gradient(ellipse at top, #d8bd8225, transparent 55%),
-        var(--hijau);
-      color: var(--putih);
-      text-align: center;
-      padding: 42px 20px 44px;
-    }
-
-    .ornamen {
-      color: var(--emas);
-      font-size: 30px;
-      margin-bottom: 4px;
-    }
-
-    .label {
-      color: #b89b60;
-      font-size: 12px;
-      font-weight: bold;
-      letter-spacing: 3px;
-      text-transform: uppercase;
-    }
-
-    h1 {
+      padding: 0;
       font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(34px, 6vw, 56px);
-      line-height: 1.08;
-      margin: 9px 0;
+      background: #f5f5ef;
+      color: #30352f;
+      line-height: 1.7;
     }
 
-    h1 span { color: var(--emas); }
-
-    main {
-      max-width: 900px;
-      margin: auto;
-      padding: 42px 22px 60px;
+    a {
+      color: inherit;
+      text-decoration: none;
     }
 
-    .atas {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 14px;
-      margin-bottom: 22px;
+    .halaman {
+      width: 100%;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    .kepala {
+      text-align: center;
+      padding: 38px 20px 30px;
+      background: #174b35;
+      color: #fff;
+      border-radius: 10px;
+    }
+
+    .kepala h1 {
+      margin: 0 0 10px;
+      font-size: clamp(27px, 5vw, 42px);
+      letter-spacing: 1px;
+      line-height: 1.3;
+    }
+
+    .kepala p {
+      margin: 0;
+      font-size: 16px;
+      color: #e5eadf;
     }
 
     .menu {
       display: flex;
-      flex-wrap: wrap;
       align-items: center;
-      gap: 9px;
-      margin: 0 0 25px;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 25px 0 35px;
     }
 
     .tombol {
-      display: inline-block;
-      border: 0;
-      border-radius: 5px;
-      padding: 11px 16px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 43px;
+      padding: 10px 19px;
+      border-radius: 6px;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      font-size: 14px;
       font-weight: bold;
-      font-size: 13px;
-      line-height: 1.5;
-      text-decoration: none;
-      cursor: pointer;
-      font-family: inherit;
-      text-align: center;
+      transition: background .2s ease;
     }
 
     .tombol-hijau {
-      background: var(--hijau);
-      color: white;
+      background: #26734d;
+    }
+
+    .tombol-hijau:hover {
+      background: #185b39;
     }
 
     .tombol-arsip {
-      background: #26342c;
-      color: #fff;
-      border: 1px solid #526157;
+      background: #8a6735;
     }
 
-    .tombol:hover { filter: brightness(.96); }
-
-    .tombol:focus-visible,
-    #backToTop:focus-visible {
-      outline: 3px solid var(--emas);
-      outline-offset: 3px;
+    .tombol-arsip:hover {
+      background: #705027;
     }
-
-    /* INDIKATOR JUMLAH BUKU */
 
     .jumlah-buku {
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      gap: 3px;
-      min-width: 42px;
-      padding: 0 2px;
-      text-decoration: none;
-      color: var(--hijau);
-      line-height: 1;
-      transition: transform .2s;
+      min-width: 48px;
+      color: #174b35;
+      font-family: Arial, sans-serif;
+      line-height: 1.2;
     }
 
-    .jumlah-buku:hover {
-      transform: translateY(-2px);
-    }
-
-    .jumlah-buku .lingkaran {
-      width: 36px;
-      height: 36px;
-      border-radius: 50%;
+    .lingkaran {
       display: flex;
       align-items: center;
       justify-content: center;
-      background: var(--emas);
-      color: var(--hijau);
-      border: 1px solid #b89b60;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: #174b35;
+      color: #fff;
       font-size: 14px;
       font-weight: bold;
-      line-height: 1;
+      border: 2px solid #d6c49c;
     }
 
     .jumlah-buku small {
+      margin-top: 4px;
       font-size: 11px;
       font-weight: bold;
-      color: var(--hijau);
     }
 
-    .label-bagian {
-      color: #94763c;
-      font-size: 11px;
-      font-weight: bold;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      margin-bottom: 5px;
-    }
-
-    h2 {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(25px, 4vw, 34px);
-      line-height: 1.3;
-      margin: 0 0 18px;
-    }
-
-    h3 {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 22px;
-      line-height: 1.35;
-      margin: 30px 0 10px;
-    }
-
-    p {
-      margin: 0 0 17px;
-      text-align: justify;
-      text-justify: inter-word;
-    }
-
-    .gambar-identitas {
-      margin: 0 0 28px;
-      text-align: center;
-    }
-
-    .gambar-identitas img {
-      display: block;
-      width: 100%;
-      max-width: 850px;
-      height: auto;
-      margin: auto;
+    .isi {
+      background: #fff;
+      padding: 30px;
       border-radius: 9px;
-      border: 1px solid var(--garis);
-      box-shadow: 0 3px 12px #00000012;
+      box-shadow: 0 2px 12px rgba(0,0,0,.05);
+    }
+
+    .isi h2 {
+      color: #174b35;
+      font-size: 25px;
+      margin: 0 0 18px;
+      line-height: 1.4;
+    }
+
+    .isi h3 {
+      color: #315d43;
+      font-size: 19px;
+      margin-top: 28px;
+      margin-bottom: 10px;
+    }
+
+    .isi p {
+      text-align: justify;
+      margin: 0 0 17px;
+    }
+
+    .garis {
+      width: 75px;
+      height: 3px;
+      background: #b18b4c;
+      margin: 18px 0 25px;
+    }
+
+    .bagian {
+      margin-top: 35px;
+    }
+
+    .daftar-pustaka {
+      padding-left: 22px;
+    }
+
+    .daftar-pustaka li {
+      margin-bottom: 9px;
     }
 
     .identitas {
-      background: var(--putih);
-      border: 1px solid var(--garis);
-      border-radius: 9px;
-      padding: clamp(20px, 4vw, 34px);
-      box-shadow: 0 3px 12px #00000008;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      margin-top: 35px;
+      padding: 20px;
+      background: #f2f4ed;
+      border-left: 4px solid #8a6735;
+      border-radius: 5px;
     }
 
-    ul {
-      padding-left: 23px;
-      margin: 8px 0 20px;
+    .identitas img {
+      width: 95px;
+      height: 95px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 3px solid #d8c49b;
     }
 
-    li {
-      margin-bottom: 8px;
-      text-align: justify;
+    .identitas p {
+      margin: 0;
+      text-align: left;
     }
 
-    .penegasan {
-      margin-top: 28px;
-      padding: 20px 22px;
-      border-left: 4px solid var(--emas);
-      background: #f1eee4;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 18px;
-      line-height: 1.7;
-      text-align: justify;
+    .penutup {
+      text-align: center;
+      margin-top: 35px;
+      padding: 24px 15px;
+      color: #e8eee7;
+      background: #174b35;
+      border-radius: 8px;
+      font-size: 13px;
     }
 
-    .akses-katalog {
-      margin-top: 26px;
-      padding-top: 22px;
-      border-top: 1px solid var(--garis);
-    }
-
-    .akses-katalog p {
-      margin-bottom: 14px;
+    .penutup p {
+      margin: 4px 0;
     }
 
     #backToTop {
-      display: none;
       position: fixed;
-      right: 22px;
-      bottom: 22px;
-      z-index: 999;
-      background: var(--hijau);
-      color: white;
-      border: 1px solid var(--emas);
-      width: 46px;
-      height: 46px;
-      padding: 0;
+      right: 20px;
+      bottom: 20px;
+      width: 43px;
+      height: 43px;
+      border: none;
       border-radius: 50%;
-      align-items: center;
-      justify-content: center;
-      font-family: Arial, Helvetica, sans-serif;
-      font-size: 25px;
-      font-weight: bold;
-      line-height: 1;
+      background: #174b35;
+      color: white;
+      font-size: 21px;
       cursor: pointer;
-      box-shadow: 0 3px 12px #00000025;
-      transition: background .2s, transform .2s;
+      display: none;
+      box-shadow: 0 2px 8px rgba(0,0,0,.2);
+      z-index: 999;
     }
 
     #backToTop:hover {
-      background: #345443;
-      transform: translateY(-3px);
+      background: #26734d;
     }
 
-    footer {
-      background: var(--hijau);
-      text-align: center;
-      padding: 28px 20px;
-      color: #fff;
-      font-size: 13px;
-      line-height: 1.5;
-    }
-
-    footer strong {
-      color: #fff;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 19px;
-    }
-
-    footer p {
-      margin: 9px 0;
-      text-align: center;
-    }
-
-    @media (max-width: 560px) {
-      .hero { padding: 27px 17px 30px; }
-      .ornamen { font-size: 26px; }
-      .label { letter-spacing: 2px; }
-      main { padding: 28px 14px 42px; }
-      .identitas { padding: 20px 17px; }
-      h3 { font-size: 20px; }
-
-      p, li {
-        text-align: justify;
-        text-justify: inter-word;
+    @media (max-width: 600px) {
+      .halaman {
+        padding: 12px;
       }
 
-      .penegasan {
-        font-size: 17px;
-        padding: 17px;
+      .kepala {
+        padding: 30px 15px;
       }
 
-      .gambar-identitas { margin-bottom: 20px; }
+      .kepala h1 {
+        font-size: 27px;
+      }
 
       .menu {
-        gap: 8px;
+        gap: 9px;
       }
 
       .tombol {
-        padding: 10px 12px;
+        padding: 9px 12px;
         font-size: 12px;
       }
 
-      .jumlah-buku {
-        min-width: 38px;
+      .isi {
+        padding: 20px 17px;
       }
 
-      .jumlah-buku .lingkaran {
-        width: 33px;
-        height: 33px;
-        font-size: 13px;
+      .isi h2 {
+        font-size: 22px;
       }
 
-      .jumlah-buku small {
-        font-size: 10px;
+      .identitas {
+        align-items: flex-start;
+        gap: 13px;
       }
 
-      #backToTop {
-        right: 14px;
-        bottom: 15px;
-        width: 42px;
-        height: 42px;
-        font-size: 23px;
+      .identitas img {
+        width: 70px;
+        height: 70px;
       }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      #backToTop,
-      .jumlah-buku { transition: none; }
     }
   </style>
 </head>
 
-<body id="top">
+<body>
 
-<header class="hero">
-  <div class="ornamen" aria-hidden="true">✧</div>
-  <div class="label">Perpustakaan Digital</div>
-  <h1>Pustaka<br><span>Uttamopadesa</span></h1>
-</header>
+  <div class="halaman">
 
-<main>
-  <div class="atas">
-    <div>
-      <div class="label-bagian">Kumpulan Karya tentang Kawruh Uttamopadesa</div>
-      <h2>Identitas Pustaka</h2>
-    </div>
+    <header class="kepala">
+      <h1>PUSTAKA UTTAMOPADESA</h1>
+      <p>Himpunan Kawruh, Pemikiran, dan Piwulang Panguripan</p>
+    </header>
+
+    <nav class="menu" aria-label="Menu utama">
+      <a class="tombol tombol-hijau" href="./daftar-buku.html">
+        ☰ Daftar Buku
+      </a>
+
+      <a class="tombol tombol-arsip" href="./jurnal.html">
+        ▤ Arsip Jurnal
+      </a>
+
+      <a class="jumlah-buku" href="./daftar-buku.html"
+         aria-label="Lihat jumlah buku">
+        <span class="lingkaran" id="jumlahBuku">0</span>
+        <small>Buku</small>
+      </a>
+    </nav>
+
+    <main class="isi">
+
+      <section>
+        <h2>Tentang Pustaka Uttamopadesa</h2>
+        <div class="garis"></div>
+
+        <p>
+          Pustaka Uttamopadesa merupakan himpunan buku yang memuat
+          berbagai pemaparan dan pengembangan pemikiran mengenai
+          Kawruh Uttamopadesa, sebuah kerangka pemikiran yang
+          dirumuskan dan disusun oleh Dhimas Purnomo, SH.
+        </p>
+
+        <p>
+          Kumpulan pustaka ini disusun sebagai sarana dokumentasi,
+          penyebarluasan, dan pengembangan berbagai pokok pemahaman
+          mengenai kehidupan manusia, pengenalan diri, kesadaran,
+          serta pembentukan perilaku dalam kehidupan sehari-hari.
+        </p>
+
+        <p>
+          Setiap buku memuat pembahasan yang saling berhubungan,
+          tetapi memiliki ruang lingkup dan pokok pemahaman masing-masing.
+          Keseluruhannya membentuk susunan kawruh yang dapat dipelajari
+          secara bertahap sesuai dengan kebutuhan pembaca.
+        </p>
+      </section>
+
+      <section class="bagian">
+        <h2>Landasan Pemahaman</h2>
+        <div class="garis"></div>
+
+        <p>
+          Kawruh Uttamopadesa menempatkan pemurnian cipta, rasa,
+          dan karsa sebagai dasar perubahan perilaku manusia.
+          Pemahaman tidak hanya diukur dari banyaknya pengetahuan
+          yang dimiliki, melainkan juga dari bagaimana pengetahuan
+          tersebut diwujudkan dalam kehidupan.
+        </p>
+
+        <p>
+          Kasunyataning lampah boten katitik saking kathahing laku
+          lahir, nanging saking owahing cipta, rasa, lan karsa
+          ingkang nuwuhaken wohing panguripan.
+        </p>
+
+        <p>
+          Dengan demikian, kawruh tidak berhenti sebagai sesuatu
+          yang dibaca, dihafalkan, atau dibicarakan. Kawruh memperoleh
+          maknanya ketika menjadi dasar bagi cara manusia berpikir,
+          merasakan, mengambil keputusan, dan menjalani kehidupan.
+        </p>
+      </section>
+
+      <section class="bagian">
+        <h2>Ruang Lingkup Pustaka</h2>
+        <div class="garis"></div>
+
+        <p>
+          Pustaka Uttamopadesa menghimpun berbagai karya yang
+          membahas dasar pemahaman kehidupan, pengenalan diri,
+          pemurnian batin, kesadaran, kawicaksanan, serta penerapan
+          laku utama dalam kehidupan manusia.
+        </p>
+
+        <p>
+          Susunan pustaka dikembangkan agar pembaca dapat mengenali
+          hubungan antar pokok pembahasan dan memahami kedudukan
+          setiap karya dalam keseluruhan kerangka kawruh.
+        </p>
+
+        <p>
+          Untuk melihat seluruh judul buku beserta pengelompokannya,
+          silakan membuka halaman Daftar Buku.
+        </p>
+      </section>
+
+      <section class="bagian">
+        <h2>Penelusuran Pustaka</h2>
+        <div class="garis"></div>
+
+        <p>
+          Halaman Daftar Buku memuat katalog karya yang telah
+          dihimpun dalam Pustaka Uttamopadesa. Sementara itu,
+          Arsip Jurnal menyediakan ruang bagi tulisan, artikel,
+          dan pemikiran yang berkaitan dengan pengembangan kawruh.
+        </p>
+
+        <p>
+          Pembaca dapat menelusuri kedua bagian tersebut melalui
+          menu yang tersedia di bagian atas halaman.
+        </p>
+
+        <ul class="daftar-pustaka">
+          <li>
+            <a href="./daftar-buku.html">
+              <strong>Daftar Buku</strong>
+            </a>
+            — katalog buku Pustaka Uttamopadesa.
+          </li>
+          <li>
+            <a href="./jurnal.html">
+              <strong>Arsip Jurnal</strong>
+            </a>
+            — kumpulan artikel dan tulisan.
+          </li>
+        </ul>
+      </section>
+
+      <section class="identitas">
+        <img src="./identitas.jpg"
+             alt="Identitas penyusun Pustaka Uttamopadesa"
+             onerror="this.style.display='none'">
+
+        <div>
+          <p><strong>Dhimas Purnomo, SH</strong></p>
+          <p>Penyusun Kawruh Uttamopadesa</p>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="penutup">
+      <p><strong>PUSTAKA UTTAMOPADESA</strong></p>
+      <p>Dokumentasi dan Pengembangan Kawruh</p>
+      <p>© <span id="tahun"></span> Dhimas Purnomo, SH</p>
+    </footer>
+
   </div>
 
-  <nav class="menu" aria-label="Menu utama">
-    <a class="tombol tombol-hijau" href="./daftar-buku.html">☰ Daftar Buku</a>
+  <button id="backToTop" aria-label="Kembali ke atas"
+          title="Kembali ke atas">↑</button>
 
-    <a class="tombol tombol-arsip" href="./jurnal.html">▤ Arsip Jurnal</a>
+  <script src="./daftar-artikel.js"></script>
 
-    <a class="jumlah-buku" href="./daftar-buku.html"
-       aria-label="Lihat jumlah buku">
-      <span class="lingkaran" id="jumlahBuku">0</span>
-      <small>Buku</small>
-    </a>
-  </nav>
+  <script>
+    (function () {
+      "use strict";
 
-  <figure class="gambar-identitas">
-    <img
-      src="./identitas.jpg"
-      alt="Identitas Pustaka Uttamopadesa"
-      loading="eager"
-    >
-  </figure>
+      const angka = document.getElementById("jumlahBuku");
 
-  <article class="identitas">
-    <p>
-      Pustaka Uttamopadesa merupakan kumpulan buku yang memuat berbagai
-      pemaparan dan pengembangan pemikiran mengenai Kawruh Uttamopadesa,
-      sebuah kerangka pemikiran filsafat dan spiritualitas yang dirumuskan
-      dan disusun oleh Dhimas Purnomo, SH. Kumpulan buku ini menjadi wadah
-      dokumentasi tertulis atas berbagai pokok pemahaman yang dikembangkan
-      dalam Kawruh Uttamopadesa.
-    </p>
+      if (
+        typeof daftarArtikel !== "undefined" &&
+        Array.isArray(daftarArtikel)
+      ) {
+        const total = daftarArtikel.filter(function (item) {
+          return item && item.judul;
+        }).length;
 
-    <p>
-      Buku-buku yang terhimpun di dalam Pustaka Uttamopadesa membahas
-      beragam persoalan mendasar mengenai kehidupan dan keberadaan manusia.
-      Ruang lingkup pembahasannya mencakup hakikat panguripan, asal-usul
-      keberadaan, jatining panguripan, hakikat manusia, kesadaran, cipta,
-      rasa, karsa, perkembangan spiritualitas, serta berbagai pemahaman
-      mengenai laku dan keutamaan hidup manusia.
-    </p>
+        angka.textContent = total;
+      } else {
+        angka.textContent = "–";
+        console.warn("Data daftarArtikel tidak berhasil dimuat.");
+      }
+    })();
 
-    <p>
-      Setiap buku disusun dengan judul dan ruang lingkup pembahasan
-      tersendiri. Ada buku yang menguraikan landasan pemahaman mengenai
-      hakikat kehidupan, ada yang secara khusus membahas keberadaan dan
-      jatining diri manusia, ada pula yang mendalami perkembangan kesadaran,
-      keadaan batin, spiritualitas, serta penerapan kawruh dalam kehidupan.
-      Keragaman tema tersebut memungkinkan setiap pokok pembahasan diuraikan
-      secara lebih khusus, terarah, dan mendalam.
-    </p>
+    document.getElementById("tahun").textContent =
+      new Date().getFullYear();
 
-    <p>
-      Buku-buku dalam Pustaka Uttamopadesa dapat dibaca secara mandiri
-      berdasarkan tema dan pokok pembahasan yang ingin dipahami. Meskipun
-      masing-masing memiliki ruang lingkup tersendiri, seluruh karya tetap
-      berada dalam kerangka pemikiran Kawruh Uttamopadesa. Dengan demikian,
-      setiap buku dapat memberikan pemahaman khusus sekaligus melengkapi
-      wawasan pembaca mengenai keseluruhan pemikiran yang dikembangkan.
-    </p>
+    const tombolAtas = document.getElementById("backToTop");
 
-    <h3>Tujuan Penghimpunan Buku</h3>
-
-    <p>
-      Pustaka Uttamopadesa disusun untuk menghimpun, mendokumentasikan,
-      dan memperkenalkan berbagai karya tulis tentang Kawruh Uttamopadesa.
-      Penghimpunan ini juga bertujuan memberikan ruang bagi setiap pokok
-      pemahaman untuk dibahas secara khusus, sehingga pembaca dapat
-      menemukan uraian yang sesuai dengan tema yang ingin didalami.
-    </p>
-
-    <ul>
-      <li>Menghimpun berbagai buku yang membahas Kawruh Uttamopadesa.</li>
-      <li>Mendokumentasikan pemaparan dan pengembangan berbagai pokok kawruh.</li>
-      <li>Menyediakan bahan bacaan dengan tema dan ruang lingkup pembahasan yang beragam.</li>
-      <li>Memudahkan pembaca mengenali dan menemukan buku sesuai kebutuhan pemahamannya.</li>
-      <li>Menjadi dokumentasi perkembangan karya-karya tentang Kawruh Uttamopadesa.</li>
-    </ul>
-
-    <h3>Ruang Lingkup Koleksi</h3>
-
-    <p>
-      Koleksi Pustaka Uttamopadesa mencakup berbagai tema yang berkaitan
-      dengan hakikat panguripan, keberadaan dan kehidupan manusia,
-      perkembangan kesadaran, cipta-rasa-karsa, keadaan batin, spiritualitas,
-      serta laku dan keutamaan hidup. Tema-tema tersebut dikembangkan dalam
-      buku-buku tersendiri sesuai dengan pokok persoalan dan kedalaman
-      pembahasannya. Daftar judul dan uraian masing-masing buku dapat
-      ditemukan melalui Katalog Buku Uttamopadesa.
-    </p>
-
-    <h3>Kedudukan Pustaka Uttamopadesa</h3>
-
-    <p>
-      Pustaka Uttamopadesa merupakan dokumentasi kumpulan karya tulis,
-      bukan nama suatu organisasi, agama, aliran kepercayaan, ataupun
-      kelompok praktik ritual. Buku-buku di dalamnya berisi pemaparan
-      pemikiran dan kawruh yang dapat dibaca, dipelajari, direnungkan,
-      serta dipahami oleh pembaca sesuai dengan minat dan kebutuhannya.
-    </p>
-
-    <p>
-      Pustaka ini bersifat terbuka terhadap pengembangan koleksi. Seiring
-      dengan pendalaman dan penyusunan karya-karya baru, buku-buku tersebut
-      dapat dihimpun sebagai bagian dari dokumentasi Pustaka Uttamopadesa.
-      Karena itu, katalog menjadi sarana untuk memperkenalkan koleksi,
-      menyajikan informasi buku, dan membantu pembaca menelusuri karya
-      yang tersedia.
-    </p>
-
-    <h3>Katalog Buku Uttamopadesa</h3>
-
-    <p>
-      Katalog Buku Uttamopadesa merupakan sarana informasi dan penelusuran
-      terhadap buku-buku yang terhimpun dalam Pustaka Uttamopadesa.
-      Melalui katalog, pembaca dapat mengenali judul buku, membaca
-      abstraksi atau deskripsi, serta membuka buku yang tersedia.
-      Katalog juga menjadi dokumentasi perkembangan koleksi seiring
-      bertambahnya karya.
-    </p>
-
-    <div class="penegasan">
-      Pustaka Uttamopadesa adalah kumpulan buku tentang Kawruh Uttamopadesa,
-      sedangkan Katalog Buku Uttamopadesa merupakan sarana informasi,
-      pengenalan, dan penelusuran terhadap keseluruhan koleksi tersebut.
-    </div>
-
-    <div class="akses-katalog">
-      <h3>Menelusuri Koleksi Pustaka</h3>
-      <p>
-        Untuk melihat judul buku, membaca abstraksi, dan membuka karya yang
-        tersedia, silakan kunjungi Katalog Buku Uttamopadesa.
-      </p>
-      <div class="menu">
-        <a class="tombol tombol-hijau" href="./daftar-buku.html">☰ Buka Daftar Buku</a>
-        <a class="tombol tombol-arsip" href="./jurnal.html">▤ Buka Arsip Jurnal</a>
-      </div>
-    </div>
-  </article>
-</main>
-
-<div class="blog-link" style="text-align:center;padding:0 15px 20px;background:var(--kertas)">
-  <a href="https://uttamopadesa67.blogspot.com/" target="_blank"
-     rel="noopener noreferrer" class="tombol tombol-arsip">
-    UTTAMOPADESA BLOG ↗
-  </a>
-</div>
-
-<footer>
-  <strong>Wedharan Kawruh Uttamopadesa</strong>
-  <p>Pustaka Digital Uttamopadesa</p>
-  <p>© 2026 Hak cipta dilindungi Undang-undang.</p>
-</footer>
-
-<button
-  id="backToTop"
-  type="button"
-  aria-label="Kembali ke atas"
-  title="Kembali ke atas"
->
-  ↑
-</button>
-
-<!-- DATA BUKU -->
-<script src="./daftar-artikel.js"></script>
-
-<!-- PENGHITUNG JUMLAH BUKU -->
-<script>
-(function () {
-  "use strict";
-
-  const angka = document.getElementById("jumlahBuku");
-
-  if (typeof daftarArtikel !== "undefined" &&
-      Array.isArray(daftarArtikel)) {
-
-    const total = daftarArtikel.filter(function (item) {
-      return item && item.judul;
-    }).length;
-
-    angka.textContent = total;
-  } else {
-    angka.textContent = "–";
-    console.warn("Data daftarArtikel tidak berhasil dimuat.");
-  }
-})();
-</script>
-
-<!-- TOMBOL KEMBALI KE ATAS -->
-<script>
-(function () {
-  const tombol = document.getElementById("backToTop");
-
-  function perbaruiTombol() {
-    tombol.style.display = window.scrollY > 300 ? "flex" : "none";
-  }
-
-  window.addEventListener("scroll", perbaruiTombol, {
-    passive: true
-  });
-
-  tombol.addEventListener("click", function () {
-    window.scrollTo({
-      top: 0,
-      behavior: "smooth"
+    window.addEventListener("scroll", function () {
+      tombolAtas.style.display =
+        window.scrollY > 300 ? "block" : "none";
     });
-  });
 
-  perbaruiTombol();
-})();
-</script>
+    tombolAtas.addEventListener("click", function () {
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+    });
+  </script>
 
 </body>
 </html>
