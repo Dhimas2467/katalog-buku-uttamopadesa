@@ -8,7 +8,6 @@
   <meta name="description" content="Pustaka Uttamopadesa merupakan kumpulan buku yang memuat pemaparan dan pengembangan berbagai pokok pemahaman tentang Kawruh Uttamopadesa.">
   <meta name="author" content="Dhimas Purnomo, SH">
   <meta name="theme-color" content="#20372d">
-  <meta name="google-site-verification" content="BZM9b_cgLCPHgacUItotSgKDyom-fjmf6UkHBgW8wZA">
 
   <style>
     :root {
@@ -86,6 +85,7 @@
     .menu {
       display: flex;
       flex-wrap: wrap;
+      align-items: center;
       gap: 9px;
       margin: 0 0 25px;
     }
@@ -121,6 +121,47 @@
     #backToTop:focus-visible {
       outline: 3px solid var(--emas);
       outline-offset: 3px;
+    }
+
+    /* INDIKATOR JUMLAH BUKU */
+
+    .jumlah-buku {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      min-width: 42px;
+      padding: 0 2px;
+      text-decoration: none;
+      color: var(--hijau);
+      line-height: 1;
+      transition: transform .2s;
+    }
+
+    .jumlah-buku:hover {
+      transform: translateY(-2px);
+    }
+
+    .jumlah-buku .lingkaran {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--emas);
+      color: var(--hijau);
+      border: 1px solid #b89b60;
+      font-size: 14px;
+      font-weight: bold;
+      line-height: 1;
+    }
+
+    .jumlah-buku small {
+      font-size: 11px;
+      font-weight: bold;
+      color: var(--hijau);
     }
 
     .label-bagian {
@@ -220,7 +261,6 @@
       height: 46px;
       padding: 0;
       border-radius: 50%;
-      display: none;
       align-items: center;
       justify-content: center;
       font-family: Arial, Helvetica, sans-serif;
@@ -264,15 +304,42 @@
       main { padding: 28px 14px 42px; }
       .identitas { padding: 20px 17px; }
       h3 { font-size: 20px; }
+
       p, li {
         text-align: justify;
         text-justify: inter-word;
       }
+
       .penegasan {
         font-size: 17px;
         padding: 17px;
       }
+
       .gambar-identitas { margin-bottom: 20px; }
+
+      .menu {
+        gap: 8px;
+      }
+
+      .tombol {
+        padding: 10px 12px;
+        font-size: 12px;
+      }
+
+      .jumlah-buku {
+        min-width: 38px;
+      }
+
+      .jumlah-buku .lingkaran {
+        width: 33px;
+        height: 33px;
+        font-size: 13px;
+      }
+
+      .jumlah-buku small {
+        font-size: 10px;
+      }
+
       #backToTop {
         right: 14px;
         bottom: 15px;
@@ -284,7 +351,8 @@
 
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
-      #backToTop { transition: none; }
+      #backToTop,
+      .jumlah-buku { transition: none; }
     }
   </style>
 </head>
@@ -307,7 +375,14 @@
 
   <nav class="menu" aria-label="Menu utama">
     <a class="tombol tombol-hijau" href="./daftar-buku.html">☰ Daftar Buku</a>
+
     <a class="tombol tombol-arsip" href="./jurnal.html">▤ Arsip Jurnal</a>
+
+    <a class="jumlah-buku" href="./daftar-buku.html"
+       aria-label="Lihat jumlah buku">
+      <span class="lingkaran" id="jumlahBuku">0</span>
+      <small>Buku</small>
+    </a>
   </nav>
 
   <figure class="gambar-identitas">
@@ -437,8 +512,10 @@
 </main>
 
 <div class="blog-link" style="text-align:center;padding:0 15px 20px;background:var(--kertas)">
-  <a href="https://uttamopadesa67.blogspot.com/" target="_blank" rel="noopener noreferrer"
-     class="tombol tombol-arsip">UTTAMOPADESA BLOG ↗</a>
+  <a href="https://uttamopadesa67.blogspot.com/" target="_blank"
+     rel="noopener noreferrer" class="tombol tombol-arsip">
+    UTTAMOPADESA BLOG ↗
+  </a>
 </div>
 
 <footer>
@@ -456,22 +533,53 @@
   ↑
 </button>
 
+<!-- DATA BUKU -->
+<script src="./daftar-artikel.js"></script>
+
+<!-- PENGHITUNG JUMLAH BUKU -->
 <script>
-  (function () {
-    const tombol = document.getElementById("backToTop");
+(function () {
+  "use strict";
 
-    function perbaruiTombol() {
-      tombol.style.display = window.scrollY > 300 ? "flex" : "none";
-    }
+  const angka = document.getElementById("jumlahBuku");
 
-    window.addEventListener("scroll", perbaruiTombol, { passive: true });
+  if (typeof daftarArtikel !== "undefined" &&
+      Array.isArray(daftarArtikel)) {
 
-    tombol.addEventListener("click", function () {
-      window.scrollTo({ top: 0, behavior: "smooth" });
+    const total = daftarArtikel.filter(function (item) {
+      return item && item.judul;
+    }).length;
+
+    angka.textContent = total;
+  } else {
+    angka.textContent = "–";
+    console.warn("Data daftarArtikel tidak berhasil dimuat.");
+  }
+})();
+</script>
+
+<!-- TOMBOL KEMBALI KE ATAS -->
+<script>
+(function () {
+  const tombol = document.getElementById("backToTop");
+
+  function perbaruiTombol() {
+    tombol.style.display = window.scrollY > 300 ? "flex" : "none";
+  }
+
+  window.addEventListener("scroll", perbaruiTombol, {
+    passive: true
+  });
+
+  tombol.addEventListener("click", function () {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
     });
+  });
 
-    perbaruiTombol();
-  })();
+  perbaruiTombol();
+})();
 </script>
 
 </body>
