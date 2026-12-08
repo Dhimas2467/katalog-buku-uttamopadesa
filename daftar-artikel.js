@@ -20,6 +20,27 @@ Buku ini menegaskan bahwa pemahaman tidak seharusnya berhenti pada pengetahuan, 
 pdf: "https://drive.google.com/file/d/1PHTWAFeIm_QYATXLmtaC_7vDJFASiSSO/view?usp=drivesdk"
 },
  {
+judul: "HAMBATAN DALAM PEMAHAMAN JATI DIRI",
+subjudul: "Menelusuri Berbagai Penghalang dalam Mengenali dan Memahami Hakikat Keberadaan Diri",
+penulis: "Dhimas Purnomo, SH",
+kategori: "kesadaran-batin",
+halaman: "hambatan-jati-diri.html",
+sampul: "hambatan-jati-diri.jpg",
+abstraksi: `Buku <b>HAMBATAN DALAM PEMAHAMAN JATI DIRI</b> merupakan naskah yang membahas berbagai persoalan mendasar yang menyebabkan manusia mengalami kesulitan dalam mengenali dan memahami hakikat keberadaan dirinya. Pembahasan ini berangkat dari pemikiran bahwa mengetahui identitas, nama, kedudukan, pengalaman, serta berbagai sifat pribadi belum tentu menunjukkan bahwa seseorang telah memahami jati dirinya. Pemahaman jati diri memerlukan kesadaran yang lebih mendalam mengenai keberadaan manusia, hubungan antara raga, jiwa, dan kesadaran, serta bagaimana pemahaman tersebut diwujudkan dalam kehidupan sehari-hari.
+
+Dalam kehidupan, manusia sering membangun gambaran tentang dirinya berdasarkan berbagai hal yang berasal dari luar. Keluarga, pendidikan, kebudayaan, pergaulan, kedudukan sosial, pengakuan orang lain, dan pengalaman pribadi turut membentuk cara seseorang menilai dirinya. Berbagai pengaruh tersebut pada dasarnya merupakan bagian dari perjalanan kehidupan. Namun, apabila diterima tanpa pemahaman dan kesadaran yang memadai, pengaruh tersebut dapat menjadi penghalang dalam mengenali keberadaan diri secara benar.
+
+Buku ini menguraikan tujuh hambatan utama dalam pemahaman jati diri. <b>Pertama</b>, ketidaktahuan terhadap keberadaan diri, yaitu keadaan ketika manusia belum memahami hakikat dirinya dan cenderung mengenali kehidupan luar daripada keberadaannya sendiri. <b>Kedua</b>, keterikatan terhadap identitas dan kedudukan, ketika nama, gelar, status sosial, kekuasaan, kepemilikan, dan pencapaian dijadikan ukuran utama keberhargaan diri. <b>Ketiga</b>, pengaruh lingkungan terhadap gambaran diri, yaitu keadaan ketika pandangan dan penilaian lingkungan diterima sebagai dasar untuk menentukan siapa dirinya.
+<b>Keempat</b>, ketergantungan terhadap pengakuan orang lain, ketika pujian, penghormatan, dan penerimaan sosial menjadi ukuran dalam menilai keberadaan diri. <b>Kelima</b>, kesombongan dan perasaan telah mengenali diri, yaitu keadaan ketika pengetahuan dan pengalaman justru melahirkan anggapan bahwa seseorang telah mencapai pemahaman tertinggi sehingga menutup diri terhadap koreksi. <b>Keenam</b>, kekeliruan menafsirkan pengalaman pribadi, terutama ketika pengalaman subjektif dianggap sebagai kebenaran mutlak tanpa pengujian yang memadai. <b>Ketujuh</b>, ketidakmampuan memahami jati diri, yaitu kesenjangan antara pengetahuan, kesadaran, dan perilaku sehingga apa yang diketahui belum terwujud dalam tindakan nyata.
+
+Ketujuh hambatan tersebut selanjutnya dipahami sebagai persoalan yang saling berkaitan. Ketidaktahuan dapat melahirkan keterikatan, pengaruh lingkungan dapat memperkuat ketergantungan terhadap pengakuan, sedangkan kesombongan dan penafsiran pengalaman yang keliru dapat menghambat perkembangan kesadaran. Apabila berbagai hambatan tersebut berlangsung bersamaan, manusia dapat semakin jauh dari pemahaman yang jernih mengenai dirinya.
+
+Dalam kerangka pemikiran Kawruh Uttamopadesa, upaya melampaui hambatan tersebut dilakukan melalui kejujuran dalam mengenali keberadaan diri, pengembangan kejernihan cipta, ketulusan rasa, dan keluhuran karsa. Pemahaman tidak cukup berhenti sebagai pengetahuan atau kesimpulan pemikiran, tetapi harus terwujud dalam keterpaduan cipta, rasa, dan karsa. Keterpaduan tersebut menjadi landasan bagi terbentuknya laku kehidupan yang sesuai antara apa yang dipikirkan, dirasakan, diucapkan, dan dilakukan.
+
+Dengan demikian, buku ini bertujuan mengajak manusia meninjau kembali berbagai anggapan tentang dirinya, mengenali hambatan yang mengaburkan kesadaran, serta membangun pemahaman jati diri yang dapat dipertanggungjawabkan melalui kenyataan perilaku. Pengenalan jati diri bukanlah pencapaian yang cukup dinyatakan melalui pengakuan pribadi, melainkan proses pemahaman yang harus terbukti dalam kehidupan nyata.`,
+pdf: "https://drive.google.com/file/d/1SZXhbZRhvGqFa6lqTnEWUReuivVEZhdV/view?usp=drivesdk"
+},
+ {
 judul: "JATI DIRI ADALAH PEMAHAMAN BUKAN HASIL RITUAL",
 subjudul: "Menemukan Kebenaran Diri melalui Pemahaman Kehidupan, Kesadaran, dan Pemurnian Cipta, Rasa, serta Karsa",
 penulis: "Dhimas Purnomo, SH",
