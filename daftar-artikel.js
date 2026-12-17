@@ -20,6 +20,36 @@ Buku ini menegaskan bahwa pemahaman tidak seharusnya berhenti pada pengetahuan, 
 pdf: "https://drive.google.com/file/d/1PHTWAFeIm_QYATXLmtaC_7vDJFASiSSO/view?usp=drivesdk"
 },
  {
+judul: "MENAPAKI KAWRUH URIP SEJATI",
+subjudul: "Memahami Hakikat Panguripan dan Mewujudkan Keluhuran Laku",
+penulis: "Dhimas Purnomo, SH",
+kategori: "laku-brata",
+halaman: "kawruh-urip-sejati.html",
+sampul: "kawruh-urip-sejati.jpg",
+abstraksi: `Menapaki Kawruh Urip Sejati merupakan buku yang memaparkan pemahaman tentang hakikat kehidupan manusia berdasarkan Kawruh Sejati dalam kerangka pemikiran Kawruh Uttamopadesa. Buku ini membahas hubungan manusia dengan Sang Sumber Panguripan, pengenalan jati diri, hakikat kesadaran, serta proses pemurnian Cipta, Rasa, dan Karsa sebagai dasar mewujudkan kehidupan yang luhur.
+
+Pembahasannya diarahkan pada pemahaman bahwa kehidupan bukan
+sekadar keberadaan jasmani, pengalaman lahiriah, atau kumpulan pengetahuan, melainkan kenyataan yang perlu dikenali dan dijalani dengan kesadaran. Pokok pemikiran buku ini berangkat dari pengertian bahwa Sang Sumber Panguripan merupakan asal keberadaan, sedangkan manusia adalah bagian dari Tatananing Panguripan. Kesadaran terhadap asal keberadaan tersebut mengarahkan manusia untuk mengenali keterbatasan dirinya dan tidak menjadikan kepentingan pribadi sebagai
+pusat kehidupan. Napas menjadi salah satu kenyataan langsung yang dapat direnungkan sebagai pengingat bahwa kehidupan tidak
+sepenuhnya berada dalam kuasa manusia.
+
+Pembahasan selanjutnya menguraikan Kawruh Sejati sebagai penerang kehidupan dan membedakannya dari pengetahuan manusia. Kawruh Sejati dipahami sebagai pepadhang yang bersumber dari Prabhawaning Panguripan, sedangkan Kawruh Kasunyatan merupakan pemahaman
+manusia terhadap kenyataan melalui proses pengenalan dan kesadaran. Pengenalan tersebut berkaitan dengan Nawa Prabodha
+sebagai proses memahami kehidupan dan Nawa Samadhi sebagai keadaan kesadaran, bukan sekadar kegiatan meditasi.
+
+Buku ini juga memaparkan struktur keberadaan manusia melalui hubungan Jatining Panguripan, Prana, Raga, Jiwa, Sukma, dan Kesadaran atau Cetana. Dalam kehidupan batin manusia, Cipta, Rasa, dan Karsa merupakan unsur penting yang membentuk pemahaman, perasaan, kehendak, serta tindakan. Ketiganya perlu dimurnikan dan dipadukan agar kehidupan tidak dikuasai oleh kekaburan pemahaman, ketidaktulusan, dan penyimpangan kehendak.
+
+Konsep utama yang menjadi landasan pemikiran buku ini adalah Purnata Jiwana, yaitu keterpaduan Cipta Wening, Tulusing Rasa, dan Utamaning Karsa. Cipta Wening merupakan kejernihan pemahaman, Tulusing Rasa merupakan kemurnian perasaan, sedangkan Utamaning Karsa merupakan keluhuran kehendak atau Karsa Sejati. Keterpaduan ketiganya perlu diwujudkan melalui laku, yaitu kesesuaian antara manah, raos, pangandika, dan lampah dalam kehidupan nyata.
+
+Pada bagian akhir, pembahasan diarahkan pada perwujudan Urip Sejati dalam kehidupan pribadi, keluarga, hubungan antar manusia, pekerjaan, serta dalam menghadapi perubahan dan persoalan. Laku ditempatkan
+sebagai ukuran kedalaman pemahaman, bukan sekadar penampilan lahiriah atau kemampuan mengungkapkan pengetahuan.
+
+Secara keseluruhan, buku ini menegaskan bahwa Urip Sejati bukan sekadar konsep, keyakinan, atau pengalaman batin, melainkan
+pemahaman tentang hakikat kehidupan yang diwujudkan melalui kesadaran, kejujuran, ketulusan, tanggung jawab, dan keluhuran
+tindakan. Tujuan akhirnya adalah mengembalikan manusia kepada kemurnian Cipta, Rasa, dan Karsa sehingga pemahaman terhadap kehidupan benar-benar hadir dalam perilaku sehari-hari.`,
+pdf: "https://drive.google.com/file/d/1nDxi_7sBqcQFtzkyMYNQchTTqoC79ZV9/view?usp=drivesdk"
+},
+ {
 judul: "HAMBATAN DALAM PEMAHAMAN JATI DIRI",
 subjudul: "Menelusuri Berbagai Penghalang dalam Mengenali dan Memahami Hakikat Keberadaan Diri",
 penulis: "Dhimas Purnomo, SH",
